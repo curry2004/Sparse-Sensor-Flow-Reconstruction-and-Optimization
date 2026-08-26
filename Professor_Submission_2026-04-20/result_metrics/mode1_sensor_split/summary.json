@@ -1,0 +1,96 @@
+{
+  "note": "Extra PCA-guided sensor experiment (not part of paper reproduction).",
+  "config": {
+    "recon_path": "outputs/models/recon_best.pt",
+    "images": "data/images",
+    "pressures": "data/pressures/ABCpressure.xlsx",
+    "mode": "to20",
+    "device": "cpu",
+    "keep_sensors": 10,
+    "pca_fit_fraction": 0.7,
+    "eval_split": "holdout",
+    "pca_components": 1,
+    "pca_variance_threshold": 0.95,
+    "window_radius": 2,
+    "x_min_frac": 0.05,
+    "x_max_frac": 0.95,
+    "y_top_frac": 0.2,
+    "y_bottom_frac": 0.8,
+    "max_eval_samples": null,
+    "pca_max_samples": null,
+    "seed": 42
+  },
+  "pca": {
+    "components_used": 1,
+    "captured_variance": 0.4066205999704301,
+    "total_variance": 0.5469843827523927
+  },
+  "selected_sets": {
+    "high_energy_indices": [
+      13,
+      11,
+      12,
+      15,
+      14,
+      18,
+      17,
+      16,
+      19,
+      10
+    ],
+    "low_energy_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "overlap_indices": []
+  },
+  "results": {
+    "full20": {
+      "n_samples": 60.0,
+      "mean_MSE": 0.04583732734123866,
+      "std_MSE": 0.0007002939925370959,
+      "mean_SSIM": 0.16051780457297962,
+      "std_SSIM": 0.0026819353481806894,
+      "mean_PSNR": 13.388308383748853,
+      "std_PSNR": 0.06580409508342051,
+      "mean_CORR": -0.14537079135576883,
+      "std_CORR": 0.004291154622287805
+    },
+    "high10": {
+      "n_samples": 60.0,
+      "mean_MSE": 0.04108437312146028,
+      "std_MSE": 0.004896035017202285,
+      "mean_SSIM": 0.1570091649889946,
+      "std_SSIM": 0.0038419212461327265,
+      "mean_PSNR": 13.894141994548981,
+      "std_PSNR": 0.5183661065018881,
+      "mean_CORR": -0.13566726384063563,
+      "std_CORR": 0.012756735164202454
+    },
+    "low10": {
+      "n_samples": 60.0,
+      "mean_MSE": 0.049032580293715,
+      "std_MSE": 0.002287016594474932,
+      "mean_SSIM": 0.15603753204147022,
+      "std_SSIM": 0.0013720424523820532,
+      "mean_PSNR": 13.09985723603504,
+      "std_PSNR": 0.20193185846138598,
+      "mean_CORR": -0.14911802733937898,
+      "std_CORR": 0.0016781261025783228
+    }
+  },
+  "delta_high10_minus_low10": {
+    "mean_SSIM": 0.0009716329475243646,
+    "mean_PSNR": 0.7942847585139408,
+    "mean_CORR": 0.013450763498743357,
+    "mean_MSE": -0.007948207172254723
+  }
+}

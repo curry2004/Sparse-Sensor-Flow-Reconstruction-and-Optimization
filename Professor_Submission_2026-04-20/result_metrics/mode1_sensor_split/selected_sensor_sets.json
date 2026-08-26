@@ -1,0 +1,37 @@
+{
+  "keep_sensors": 10,
+  "high_energy_indices": [
+    13,
+    11,
+    12,
+    15,
+    14,
+    18,
+    17,
+    16,
+    19,
+    10
+  ],
+  "low_energy_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "overlap_indices": [],
+  "pca_components_used": 1,
+  "captured_variance": 0.4066205999704301,
+  "sensor_layout": {
+    "x_min_frac": 0.05,
+    "x_max_frac": 0.95,
+    "y_top_frac": 0.2,
+    "y_bottom_frac": 0.8,
+    "window_radius": 2
+  }
+}

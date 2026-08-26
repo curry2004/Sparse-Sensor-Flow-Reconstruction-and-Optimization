@@ -1,0 +1,18 @@
+{
+  "recon": {
+    "n_samples": 1,
+    "avg_MSE": 0.000872946809977293,
+    "avg_SSIM": 0.9809725880622864,
+    "avg_PSNR_dB": 30.590122177344114,
+    "avg_CORR": 0.9800354838371277
+  },
+  "indirect_detection_unlabeled": {
+    "n_samples": 1,
+    "mean_xSTLE_px": 29.0,
+    "std_xSTLE_px": 0.0,
+    "min_xSTLE_px": 29.0,
+    "max_xSTLE_px": 29.0,
+    "mean_xSTLE_mm": 29.464,
+    "std_xSTLE_mm": 0.0
+  }
+}

@@ -1,0 +1,21 @@
+Subject: BTP Results and Figures Submission
+
+Dear Professor,
+
+I hope you are doing well.
+
+I am sharing the compiled results for my BTP work on scramjet flow-field reconstruction and shock train leading edge detection. The attached folder contains the complete results summary, all generated figures/images, and the supporting CSV/JSON metric files.
+
+The main findings are:
+
+1. The reproduced CNN reconstruction model achieved stronger performance than the original paper's reported results, reaching SSIM up to 0.983, PSNR around 30.34 dB, and Pearson correlation around 0.985 for the 20-sensor case.
+2. The ablation study shows that the reconstruction remains robust even with reduced sensor counts, with 3-4 sensors still producing competitive reconstruction quality.
+3. The PCA-guided sensor placement study indicates that uniform reduced sensor arrays perform better for this CNN-based reconstruction pipeline than clustered high-variance sensor placement.
+4. The attached images include reconstruction comparisons, sensor placement visualizations, PCA energy maps, ablation plots, and error/evaluation figures.
+
+Please find the results package attached for your review. I would be grateful for your feedback and suggestions on the next steps.
+
+Thank you.
+
+Regards,
+[Your Name]

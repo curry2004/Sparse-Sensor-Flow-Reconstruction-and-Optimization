@@ -1,0 +1,113 @@
+{
+  "note": "Extra PCA-guided sensor experiment (not part of paper reproduction).",
+  "config": {
+    "recon_path": "outputs/extra_pca_addon_model_v2/models/recon_best_loss.pt",
+    "images": "data/images",
+    "pressures": "data/pressures/ABCpressure.xlsx",
+    "mode": "to20",
+    "device": "cpu",
+    "keep_sensors": 14,
+    "pca_fit_fraction": 0.7,
+    "eval_split": "holdout",
+    "pca_components": null,
+    "pca_variance_threshold": 0.95,
+    "window_radius": 2,
+    "x_min_frac": 0.05,
+    "x_max_frac": 0.95,
+    "y_top_frac": 0.2,
+    "y_bottom_frac": 0.8,
+    "max_eval_samples": 40,
+    "pca_max_samples": null,
+    "seed": 42
+  },
+  "pca": {
+    "components_used": 14,
+    "captured_variance": 0.9502157104519655,
+    "total_variance": 0.5469843827523927
+  },
+  "selected_sets": {
+    "high_energy_indices": [
+      12,
+      11,
+      13,
+      14,
+      15,
+      18,
+      16,
+      17,
+      19,
+      10,
+      9,
+      8,
+      7,
+      6
+    ],
+    "low_energy_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      19,
+      17,
+      16
+    ],
+    "overlap_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      16,
+      17,
+      19
+    ]
+  },
+  "results": {
+    "full20": {
+      "n_samples": 40.0,
+      "mean_MSE": 0.07425990008923691,
+      "std_MSE": 0.09024982335371802,
+      "mean_SSIM": 0.5116895839571953,
+      "std_SSIM": 0.23122800393104706,
+      "mean_PSNR": 16.82912316290288,
+      "std_PSNR": 8.649796341782562,
+      "mean_CORR": 0.7587047025561333,
+      "std_CORR": 0.06972429895823631
+    },
+    "high14": {
+      "n_samples": 40.0,
+      "mean_MSE": 0.10515714706853033,
+      "std_MSE": 0.0909245394316535,
+      "mean_SSIM": 0.35288310423493385,
+      "std_SSIM": 0.028262364539874737,
+      "mean_PSNR": 11.69335050714125,
+      "std_PSNR": 4.387990185765404,
+      "mean_CORR": 0.7084911808371543,
+      "std_CORR": 0.0084894131962877
+    },
+    "low14": {
+      "n_samples": 40.0,
+      "mean_MSE": 0.11700537916040048,
+      "std_MSE": 0.09973267985973079,
+      "mean_SSIM": 0.36669865176081656,
+      "std_SSIM": 0.027653391518683082,
+      "mean_PSNR": 11.876913180508435,
+      "std_PSNR": 5.545855613028913,
+      "mean_CORR": 0.7163953572511673,
+      "std_CORR": 0.02303097418880941
+    }
+  },
+  "delta_high14_minus_low14": {
+    "mean_SSIM": -0.01381554752588271,
+    "mean_PSNR": -0.18356267336718446,
+    "mean_CORR": -0.007904176414012976,
+    "mean_MSE": -0.01184823209187015
+  }
+}

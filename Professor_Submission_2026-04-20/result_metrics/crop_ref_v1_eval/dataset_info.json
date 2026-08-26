@@ -1,0 +1,8 @@
+{
+  "n_images": 201,
+  "mode": "to20",
+  "mm_per_pixel": 1.016,
+  "has_labels": false,
+  "images_dir": "C:\\Users\\hp\\Desktop\\BTP Project - 2\\data\\images",
+  "pressure_file": "C:\\Users\\hp\\Desktop\\BTP Project - 2\\data\\pressures\\ABCpressure.xlsx"
+}

@@ -1,0 +1,2 @@
+sample_idx,gt_px,indirect_px,indirect_mm,time_ms,ssim,psnr
+0,nan,29,29.464,0.0,0.9809725880622864,30.590122177344114
